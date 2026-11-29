@@ -35,9 +35,14 @@ warnings.filterwarnings("ignore")
 
 sns.set_style("whitegrid")
 
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+DATA_FILE = os.path.join(BASE_DIR, "insurance.csv")
+MODELS_DIR = os.path.join(BASE_DIR, "models")
+GRAPHS_DIR = os.path.join(BASE_DIR, "graphs")
+
 # Create folders
-os.makedirs("graphs", exist_ok=True)
-os.makedirs("models", exist_ok=True)
+os.makedirs(GRAPHS_DIR, exist_ok=True)
+os.makedirs(MODELS_DIR, exist_ok=True)
 
 print("=" * 60)
 print("INSUREWISE - MEDICAL INSURANCE COST PREDICTION")
@@ -46,8 +51,8 @@ print("=" * 60)
 
 # %% 2. LOAD DATASET
 
-# Dataset is directly inside MiniProjectML folder
-df = pd.read_csv("insurance.csv")
+# Dataset loaded using relative or directory-aware path
+df = pd.read_csv(DATA_FILE if os.path.exists(DATA_FILE) else "insurance.csv")
 
 print("\nFIRST FIVE ROWS")
 print(df.head())
@@ -105,7 +110,7 @@ plt.xlabel("Age")
 plt.ylabel("Insurance Charges ($)")
 
 plt.tight_layout()
-plt.savefig("graphs/age_vs_charges.png")
+plt.savefig(os.path.join(GRAPHS_DIR, "age_vs_charges.png"))
 plt.show()
 
 
@@ -125,7 +130,7 @@ plt.xlabel("BMI")
 plt.ylabel("Insurance Charges ($)")
 
 plt.tight_layout()
-plt.savefig("graphs/bmi_vs_charges.png")
+plt.savefig(os.path.join(GRAPHS_DIR, "bmi_vs_charges.png"))
 plt.show()
 
 
@@ -140,7 +145,7 @@ plt.xlabel("Smoker")
 plt.ylabel("Insurance Charges ($)")
 
 plt.tight_layout()
-plt.savefig("graphs/smoking_vs_charges.png")
+plt.savefig(os.path.join(GRAPHS_DIR, "smoking_vs_charges.png"))
 plt.show()
 
 
@@ -155,7 +160,7 @@ plt.xlabel("Region")
 plt.ylabel("Insurance Charges ($)")
 
 plt.tight_layout()
-plt.savefig("graphs/region_vs_charges.png")
+plt.savefig(os.path.join(GRAPHS_DIR, "region_vs_charges.png"))
 plt.show()
 
 
@@ -176,13 +181,13 @@ plt.xlabel("BMI")
 plt.ylabel("Insurance Charges ($)")
 
 plt.tight_layout()
-plt.savefig("graphs/bmi_regression.png")
+plt.savefig(os.path.join(GRAPHS_DIR, "bmi_regression.png"))
 plt.show()
 
 
 # 4.6 Correlation Heatmap
 
-numeric_df = df.select_dtypes(include=np.number)
+numeric_df = df.select_dtypes(include=[np.number])
 
 correlation = numeric_df.corr()
 
@@ -198,7 +203,7 @@ sns.heatmap(
 plt.title("Correlation Heatmap")
 
 plt.tight_layout()
-plt.savefig("graphs/correlation_heatmap.png")
+plt.savefig(os.path.join(GRAPHS_DIR, "correlation_heatmap.png"))
 plt.show()
 
 print("\nCORRELATION WITH CHARGES")
@@ -215,7 +220,7 @@ plt.title("Insurance Charges - Outlier Detection")
 plt.ylabel("Charges ($)")
 
 plt.tight_layout()
-plt.savefig("graphs/charges_outliers.png")
+plt.savefig(os.path.join(GRAPHS_DIR, "charges_outliers.png"))
 plt.show()
 
 # Calculate Q1 and Q3
@@ -503,7 +508,7 @@ print(results_df.round(2).to_string(index=False))
 
 # Save comparison
 results_df.to_csv(
-    "models/model_comparison.csv",
+    os.path.join(MODELS_DIR, "model_comparison.csv"),
     index=False
 )
 
@@ -561,7 +566,7 @@ plt.legend()
 
 plt.tight_layout()
 
-plt.savefig("graphs/overfitting_analysis.png")
+plt.savefig(os.path.join(GRAPHS_DIR, "overfitting_analysis.png"))
 
 plt.show()
 
@@ -603,7 +608,7 @@ plt.legend()
 
 plt.tight_layout()
 
-plt.savefig("graphs/actual_vs_predicted.png")
+plt.savefig(os.path.join(GRAPHS_DIR, "actual_vs_predicted.png"))
 
 plt.show()
 
@@ -633,7 +638,7 @@ plt.title("Residual Analysis")
 
 plt.tight_layout()
 
-plt.savefig("graphs/residual_analysis.png")
+plt.savefig(os.path.join(GRAPHS_DIR, "residual_analysis.png"))
 
 plt.show()
 
@@ -660,12 +665,12 @@ best_model = trained_models[best_model_name]
 # Save trained model
 joblib.dump(
     best_model,
-    "models/best_model.pkl"
+    os.path.join(MODELS_DIR, "best_model.pkl")
 )
 
 # Save model name
 with open(
-    "models/best_model_name.txt",
+    os.path.join(MODELS_DIR, "best_model_name.txt"),
     "w"
 ) as file:
 
@@ -691,7 +696,7 @@ print("\nMODEL SAVED SUCCESSFULLY!")
 
 # Load saved model
 loaded_model = joblib.load(
-    "models/best_model.pkl"
+    os.path.join(MODELS_DIR, "best_model.pkl")
 )
 
 # New customer details
