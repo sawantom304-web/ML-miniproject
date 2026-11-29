@@ -30,6 +30,8 @@ an interactive Streamlit dashboard.
 | `graphs/` | Generated exploratory and model-analysis visualizations |
 | `InsureWise_Project_Report.docx` | Comprehensive academic project documentation report (.docx) |
 | `InsureWise_Presentation.pptx` | 6-slide presentation covering architecture, benchmarks and UI (.pptx) |
+| `PROJECT_REPORT.md` | Full project documentation report readable directly in GitHub |
+| `PRESENTATION.md` | Presentation slide deck readable directly in GitHub |
 | `requirements.txt` | Python dependencies |
 
 ## Input Features
