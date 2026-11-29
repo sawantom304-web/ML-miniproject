@@ -28,6 +28,8 @@ an interactive Streamlit dashboard.
 | `models/best_model_name.txt` | Name of the selected model |
 | `models/model_comparison.csv` | Comparison of model performance |
 | `graphs/` | Generated exploratory and model-analysis visualizations |
+| `InsureWise_Project_Report.docx` | Comprehensive academic project documentation report (.docx) |
+| `InsureWise_Presentation.pptx` | 6-slide presentation covering architecture, benchmarks and UI (.pptx) |
 | `requirements.txt` | Python dependencies |
 
 ## Input Features
