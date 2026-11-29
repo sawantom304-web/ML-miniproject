@@ -25,8 +25,20 @@
 | **Department / Degree** | Department of Computer Science & Engineering • B.Tech CSE |
 | **Batch / Cohort** | 2025 – 2029 • Jeff Bezos Cohort |
 | **Course Subject** | Machine Learning Fundamentals |
-| **Project Contributor** | **Prince Singh** ([@PRINCE7021](https://github.com/PRINCE7021)) |
+| **Project Title** | InsureWise: Medical Insurance Cost Prediction |
 | **Core Domain** | Healthcare Economics, Risk Stratification & Predictive Regression Modeling |
+
+---
+
+## 👥 Team Members & Contributors
+
+| Sr. No. | Name | Roll No. | GitHub / Email | Role / Contribution |
+| :---: | :--- | :---: | :--- | :--- |
+| 1 | **Prince Singh** | 150096725168 | [@PRINCE7021](https://github.com/PRINCE7021) | ML Architecture, Benchmarking & Documentation |
+| 2 | **Om Sawant** | 150096725194 | [@sawantom304-web](https://github.com/sawantom304-web) | Repository Owner, Model Prototyping & Streamlit App |
+| 3 | **Om Maurya** | 150096725208 | [@Omkumarmaurya99](https://github.com/Omkumarmaurya99) | Data Analysis & Statistical Preprocessing |
+| 4 | **Kushal Nakrani** | 150096725176 | [kushalnakrani67@gmail.com](mailto:kushalnakrani67@gmail.com) | EDA Visualizations & Feature Correlation |
+| 5 | **Vyom Shah** | 150096725053 | [@VYOMSHAH14](https://github.com/VYOMSHAH14) | Model Testing, Validation & Batch Inference |
 
 ---
 
@@ -205,6 +217,12 @@ This repository contains ready-to-submit documentation for university examinatio
 
 ## 👥 Contributors & Acknowledgements
 
-- **Prince Singh** — Machine Learning Pipeline Architecture, Benchmark Evaluation, and Documentation ([@PRINCE7021](https://github.com/PRINCE7021))
-- **Om Sawant** — Project Collaborator ([@sawantom304-web](https://github.com/sawantom304-web))
-- **ITM Skill University** — Department of Computer Science & Engineering
+| Member | Details |
+| :--- | :--- |
+| **Prince Singh** | ML Pipeline Architecture, Evaluation Benchmarks & Documentation ([@PRINCE7021](https://github.com/PRINCE7021)) |
+| **Om Sawant** | Repository Owner, Prototyping & Streamlit App ([@sawantom304-web](https://github.com/sawantom304-web)) |
+| **Om Maurya** | Data Exploration & Preprocessing ([@Omkumarmaurya99](https://github.com/Omkumarmaurya99)) |
+| **Kushal Nakrani** | Feature Engineering & Analytics ([kushalnakrani67@gmail.com](mailto:kushalnakrani67@gmail.com)) |
+| **Vyom Shah** | Model Validation & Testing ([@VYOMSHAH14](https://github.com/VYOMSHAH14)) |
+
+- **Academic Institution:** **ITM Skill University** — Department of Computer Science & Engineering (Cohort: Jeff Bezos, 2025–2029)

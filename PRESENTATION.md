@@ -7,8 +7,13 @@
 - **Project Title:** InsureWise: Medical Insurance Cost Prediction
 - **Subtitle:** Regression Modeling, Actuarial Risk Analysis & Interactive Streamlit Dashboard
 - **Category:** Machine Learning Fundamentals Mini Project
-- **Academic Program:** ITM Skill University • B.Tech CSE (2025–2029)
-- **Contributor:** Prince Singh (`PRINCE7021`)
+- **Academic Program:** ITM Skill University • B.Tech CSE (2025–2029) • Cohort: Jeff Bezos
+- **Team Members:**
+  1. Prince Singh (Roll No. 150096725168 / @PRINCE7021)
+  2. Om Sawant (Roll No. 150096725194 / @sawantom304-web)
+  3. Om Maurya (Roll No. 150096725208 / @Omkumarmaurya99)
+  4. Kushal Nakrani (Roll No. 150096725176 / kushalnakrani67@gmail.com)
+  5. Vyom Shah (Roll No. 150096725053 / @VYOMSHAH14)
 
 ---
 

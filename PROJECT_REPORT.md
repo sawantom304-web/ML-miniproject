@@ -3,8 +3,16 @@
 
 **Academic Context:** ITM SKILL UNIVERSITY • B.Tech CSE (2025–2029)  
 **Subject:** Machine Learning Fundamentals  
-**Contributor:** Prince Singh (`PRINCE7021`)  
 **Repository:** [ML-miniproject](https://github.com/sawantom304-web/ML-miniproject)
+
+### Project Team Members
+| Sr. No. | Name | Roll No. | Contact / GitHub |
+| :---: | :--- | :---: | :--- |
+| 1 | **Prince Singh** | 150096725168 | [@PRINCE7021](https://github.com/PRINCE7021) |
+| 2 | **Om Sawant** | 150096725194 | [@sawantom304-web](https://github.com/sawantom304-web) |
+| 3 | **Om Maurya** | 150096725208 | [@Omkumarmaurya99](https://github.com/Omkumarmaurya99) |
+| 4 | **Kushal Nakrani** | 150096725176 | [kushalnakrani67@gmail.com](mailto:kushalnakrani67@gmail.com) |
+| 5 | **Vyom Shah** | 150096725053 | [@VYOMSHAH14](https://github.com/VYOMSHAH14) |
 
 ---
 
